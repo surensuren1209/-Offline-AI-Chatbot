@@ -1,0 +1,4 @@
+requests
+colorama
+ollama
+ollama pull llama2
